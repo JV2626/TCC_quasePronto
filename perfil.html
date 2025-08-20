@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Perfil | I Will</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/perfil.css">
+</head>
+<body>
+    <div class="profile-container">
+        <div class="profile-header">
+            <img src="img/avatar.png" alt="Foto do perfil" class="profile-pic" id="profilePic">
+            <h1 id="userName">Carregando...</h1>
+            <p class="user-email" id="userEmail">carregando@email.com</p>
+        </div>
+
+        <div class="profile-details">
+            <div class="detail-card">
+                <i class="fas fa-phone"></i>
+                <div>
+                    <h3>Telefone</h3>
+                    <p id="userPhone">(00) 00000-0000</p>
+                </div>
+            </div>
+
+            <div class="detail-card">
+                <i class="fas fa-users"></i>
+                <div>
+                    <h3>Turma</h3>
+                    <p id="userClass">Carregando...</p>
+                </div>
+            </div>
+
+            <div class="detail-card">
+                <i class="fas fa-envelope"></i>
+                <div>
+                    <h3>E-mail</h3>
+                    <p id="userEmail2">carregando@email.com</p>
+                </div>
+            </div>
+        </div>
+
+        <button class="btn-edit" onclick="window.location.href='vendas.html'">
+            <i class="fas fa-edit"></i> Voltar
+        </button>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/8.1.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.1.0/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.1.0/firebase-firestore.js"></script>
+
+    <script src="javascript/perfil.js"></script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I Will - Página de Vendas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/vendas.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="img/icon.png" alt="Ícone I Will">
+            <span>I Will</span>
+        </div>
+        
+        <div class="welcome-message" id="welcomeMessage"></div>
+        
+        <nav class="main-nav">
+            <button class="btn btn-primary" onclick="window.location.href='cadProduto.html'">
+                <i class="fas fa-plus-circle"></i> Novo Serviço
+            </button>
+            <button class="btn btn-secondary" onclick="window.location.href='index.html'">
+                <i class="fas fa-home"></i> Início
+            </button>
+            <button class="btn btn-secondary" onclick="window.location.href='perfil.html'">
+                <i class="fas fa-user"></i> Perfil
+            </button>
+            <button id="logoutBtnNav" class="btn btn-secondary">
+                <i class="fas fa-sign-out-alt"></i> Sair
+            </button>
+        </nav>
+        
+        <div class="menu-container">
+            <button class="menu-btn" id="menuBtn">
+                <i class="fas fa-ellipsis-v"></i>
+            </button>
+            <div class="dropdown-menu" id="dropdownMenu">
+                <a href="perfil.html"><i class="fas fa-user-cog"></i> Meu Perfil</a>
+                <a href="cadProduto.html"><i class="fas fa-plus-circle"></i> Novo Serviço</a>
+                <a href="ajuda.html"><i class="fas fa-question-circle"></i> Ajuda</a>
+                <a href="sobre.html"><i class="fas fa-info-circle"></i> Sobre</a>
+                <button id="logoutBtnDropdown"><i class="fas fa-sign-out-alt"></i> Sair</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="hero-content">
+                <h2>Transforme seu talento em renda extra!</h2>
+                <p>Conecte-se com oportunidades e mostre suas habilidades para a comunidade</p>
+            </div>
+        </section>
+
+        <section class="search-section">
+            <div class="search-container">
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Pesquise um serviço..." id="searchInput">
+                </div>
+                <div class="filter-options">
+                    <select id="categoryFilter">
+                        <option value="">Todas categorias</option>
+                        <option value="design">Design</option>
+                        <option value="programacao">Programação</option>
+                        <option value="marketing">Marketing</option>
+                    </select>
+                    <select id="ratingFilter">
+                        <option value="">Qualquer avaliação</option>
+                        <option value="4">4+ estrelas</option>
+                        <option value="3">3+ estrelas</option>
+                    </select>
+                </div>
+            </div>
+        </section>
+
+        <section class="products-section">
+            <div class="loader" id="loader">
+                <div class="spinner"></div>
+                <p>Carregando serviços...</p>
+            </div>
+            
+            <div class="product-grid" id="productGrid">
+                </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            </div>
+    </footer>
+
+    <div id="productModal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close-btn" id="modalCloseBtn">&times;</button>
+            <div id="modalBody">
+                <div class="loader" id="modalLoader">
+                    <div class="spinner"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-firestore.js"></script>
+    
+    <script src="javascript/vendas.js"></script>
+</body>
+</html>

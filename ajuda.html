@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajuda e Denúncias - i Will</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/ajuda.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="img/icon.png" alt="Ícone I Will">
+        </div>
+        <nav>
+            <button class="btn" onclick="window.location.href='index.html'">Voltar</button>
+        </nav>
+    </header>
+    
+    <main>
+        <section class="hero">
+            <h1>Central de Ajuda e Denúncias</h1>
+            <p>Encontre tutoriais para usar a plataforma ou reporte comportamentos inadequados para mantermos nossa comunidade segura.</p>
+            <button class="btn" onclick="window.location.href='login.html'">Acessar Minha Conta</button>
+        </section>
+
+        <div class="info-buttons">
+            <button class="info-btn" onclick="showInfo('tutoriais')">Como Usar a Plataforma</button>
+            <button class="info-btn" onclick="showInfo('denuncias')">Fazer uma Denúncia</button>
+        </div>
+
+        <div id="tutoriais" class="info-content">
+            <h2 class="info-title"><i class="fas fa-graduation-cap"></i> Tutoriais</h2>
+            <div class="faq-section">
+                <div class="faq-item">
+                    <h3 class="faq-question" onclick="toggleFAQ(this)">Como me cadastrar? <span>+</span></h3>
+                    <div class="faq-answer">
+                        <p>Para se cadastrar, clique no botão "Acessar Minha Conta" na página inicial e preencha o formulário com suas informações de aluno da Etec.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <h3 class="faq-question" onclick="toggleFAQ(this)">Como publico um serviço? <span>+</span></h3>
+                    <div class="faq-answer">
+                        <p>Após o login, acesse a página "Novo Produto". Preencha os detalhes do seu serviço, incluindo nome, descrição, preço e prazo de entrega, e clique em "Publicar".</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <h3 class="faq-question" onclick="toggleFAQ(this)">Como entro em contato com um vendedor? <span>+</span></h3>
+                    <div class="faq-answer">
+                        <p>No momento, o contato com o vendedor é feito diretamente pelo WhatsApp. Clique no ícone de WhatsApp no perfil do vendedor para iniciar uma conversa.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="denuncias" class="info-content">
+            <h2 class="info-title"><i class="fas fa-exclamation-triangle"></i> Fazer uma Denúncia</h2>
+            <p>Se você encontrar um comportamento inadequado ou um anúncio que viole nossas regras, por favor, nos informe. Sua denúncia é anônima e nos ajuda a manter a comunidade segura.</p>
+            <form id="form-denuncia">
+                <div class="form-group">
+                    <label for="denunciado">Quem você deseja denunciar?</label>
+                    <input type="text" id="denunciado" required placeholder="Nome do usuário ou do anúncio">
+                </div>
+                
+                <div class="form-group">
+                    <label for="motivo">Motivo da denúncia</label>
+                    <select id="motivo" required>
+                        <option value="">Selecione um motivo...</option>
+                        <option value="inadequado">Comportamento inadequado</option>
+                        <option value="golpe">Tentativa de golpe</option>
+                        <option value="spam">Spam</option>
+                        <option value="outro">Outro</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="descricao">Descreva o ocorrido</label>
+                    <textarea id="descricao" required placeholder="Inclua detalhes como data, horário e qualquer prova disponível (prints, mensagens)"></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="provas">Anexar provas (opcional)</label>
+                    <input type="file" id="provas" multiple>
+                    <p style="font-size: 0.9rem; color: #777; margin-top: 5px;">Formatos aceitos: JPG, PNG, PDF (até 5MB cada)</p>
+                </div>
+                
+                <div style="text-align: center; margin-top: 30px;">
+                    <button type="submit" class="btn">Enviar Denúncia</button>
+                    <p style="font-size: 0.9rem; color: #777; margin-top: 15px;">Todas as denúncias são analisadas pela equipe de moderação e mantidas em sigilo.</p>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2025 i Will - Plataforma de Serviços para Alunos da Etec</p>
+    </footer>
+
+    <script src="javascript/ajuda.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>i Will - Plataforma de Serviços para Alunos</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/sobre.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="img/icon.png" alt="Ícone I Will">
+        </div>
+        <nav>
+            <button class="btn" onclick="window.location.href='index.html'"><i class="fas fa-arrow-left"></i> Voltar</button>
+        </nav>
+    </header>
+   
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1>Conectando Talentos na Etec</h1>
+            <p>Uma plataforma feita por alunos para alunos, onde você pode oferecer e contratar serviços dentro da comunidade escolar.</p>
+            <button class="btn pulse" onclick="window.location.href='login.html'"><i class="fas fa-rocket"></i> Comece agora</button>
+        </section>
+ 
+        <!-- Cards Section -->
+        <div class="info-cards">
+            <div class="card">
+                <i class="fas fa-users"></i>
+                <h2>Comunidade</h2>
+                <p>Conecte-se com outros alunos talentosos da Etec e descubra oportunidades de colaboração.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-handshake"></i>
+                <h2>Serviços</h2>
+                <p>Ofereça suas habilidades ou encontre quem possa te ajudar com o que você precisa.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-star"></i>
+                <h2>Reputação</h2>
+                <p>Construa sua reputação através de avaliações e feedbacks da comunidade.</p>
+            </div>
+        </div>
+ 
+        <!-- Botões para mostrar informações -->
+        <div class="info-buttons">
+            <button class="info-btn" onclick="showInfo('quem-somos')"><i class="fas fa-user-friends"></i> Quem Somos</button>
+            <button class="info-btn" onclick="showInfo('sobre')"><i class="fas fa-info-circle"></i> Sobre o i Will</button>
+        </div>
+ 
+        <!-- Conteúdo oculto -->
+        <div id="quem-somos" class="info-content">
+            <h2>Quem Somos</h2>
+            <p>Somos um grupo de alunos da Etec que acredita no poder da colaboração, do empreendedorismo e do desenvolvimento de habilidades práticas. Pensando nisso, criamos o "i Will", uma plataforma feita por e para estudantes, com o objetivo de fortalecer nossa comunidade e abrir portas para oportunidades reais dentro e fora da escola.</p>
+            <p>Nosso time é composto por estudantes de diferentes cursos, unidos pela vontade de fazer a diferença e criar soluções que beneficiem toda a comunidade acadêmica.</p>
+        </div>
+ 
+        <div id="sobre" class="info-content">
+            <h2>Sobre o i Will</h2>
+            <p>O i Will é uma plataforma exclusiva para alunos da Etec anunciarem, venderem e comprarem serviços como:</p>
+            <ul>
+                <li>Design gráfico e ilustração</li>
+                <li>Aulas particulares e tutoria em matérias escolares</li>
+                <li>Desenvolvimento de sites e aplicativos</li>
+                <li>Revisão de textos e trabalhos acadêmicos</li>
+                <li>Edição de vídeos e fotos</li>
+                <li>Traduções e aulas de idiomas</li>
+                <li>E muito mais!</li>
+            </ul>
+            <p>Cada usuário poderá criar anúncios com descrições detalhadas, preços, e exemplos de seus trabalhos anteriores. As transações financeiras serão feitas fora da plataforma, garantindo simplicidade e segurança.</p>
+            <p>Os serviços poderão ser avaliados por quem contratou, criando uma rede de confiança e incentivando a qualidade. Todos os anúncios passarão por moderação para manter o padrão da plataforma.</p>
+        </div>
+    </main>
+ 
+    <footer>
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+        <p>© 2025 i Will </p>
+        <p style="margin-top: 10px; font-size: 0.9rem; opacity: 0.8;"> Plataforma de Serviços para Alunos da Etec</p>
+    </footer>
+ 
+    <!-- Botão de Acessibilidade -->
+    <button class="accessibility-btn" id="accessibilityBtn" aria-label="Menu de Acessibilidade">
+        <i class="fas fa-universal-access"></i>
+    </button>
+ 
+    <div class="accessibility-panel" id="accessibilityPanel">
+        <h3>Acessibilidade</h3>
+        <div class="accessibility-option" onclick="toggleHighContrast()">
+            <i class="fas fa-adjust"></i>
+            <span>Alto Contraste</span>
+        </div>
+        <div class="accessibility-option" onclick="increaseFontSize()">
+            <i class="fas fa-text-height"></i>
+            <span>Aumentar Fonte</span>
+        </div>
+        <div class="accessibility-option" onclick="resetAccessibility()">
+            <i class="fas fa-undo"></i>
+            <span>Redefinir</span>
+        </div>
+    </div>
+ 
+   <script src="javascript/sobre.js"></script>
+</body>
+</html>
